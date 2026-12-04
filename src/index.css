@@ -22,7 +22,7 @@
     --secondary: #353638;
     --secondary-foreground: #ffffff;
     --muted: #353638;
-    --muted-foreground: #50545D;
+    --muted-foreground: #9CA1AA; /* was #50545D (2.2:1 on cards); AA on background, card and muted */
     --accent: #353638;
     --accent-foreground: #ffffff;
     --destructive: #FB4447;
